@@ -1,3 +1,8 @@
+---
+layout: post
+title: "Repaso de Comandos Git y GitHub"
+---
+
 # Repaso de Comandos Git y GitHub
 
 ## Bloque 1: Uso Básico y Repositorio Local
